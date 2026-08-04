@@ -1,16 +1,43 @@
-# fruit_ripeness_app
+# Fruit Ripeness AI
 
-A new Flutter project.
+Android application for fruit type and ripeness classification using Flutter and TensorFlow Lite.
 
-## Getting Started
+## 📱 Features
 
-This project is a starting point for a Flutter application.
+- Fruit type classification
+- Fruit ripeness classification
+- Confidence score
+- Image selection from gallery
+- Scan history
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Technologies
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter
+- Dart
+- TensorFlow Lite
+- CNN
+- SQLite
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Getting Started
+
+Clone this repository:
+
+```bash
+git clone https://github.com/elndo/fruit-ripeness-ai.git
+```
+
+Install dependencies:
+
+```bash
+flutter pub get
+```
+
+Run the application:
+
+```bash
+flutter run
+```
+
+## 👨‍💻 Developer
+
+Vernando Rangga Jaka Saputra
