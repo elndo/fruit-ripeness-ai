@@ -1,0 +1,53 @@
+name: fruit_ripeness_app
+description: "A mobile app for fruit classification and ripeness detection using AI"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # TensorFlow Lite
+  tflite_flutter: ^0.12.1
+
+  # Camera / Gallery
+  image_picker: ^1.0.7
+
+  # Image processing (resize, RGB)
+  image: ^4.1.7
+
+  # File system
+  path_provider: ^2.1.2
+
+  sqflite: ^2.3.3
+  path: ^1.9.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets (TFLite models & labels)
+  assets:
+    - assets/models/apel_kematangan.tflite
+    - assets/models/jeruk_kematangan.tflite
+    - assets/models/nanas_kematangan.tflite
+    - assets/models/strowbery_kematangan.tflite
+    - assets/models/apel_kematangan.tflite
+    - assets/models/model_jenis_buah.tflite
+    - assets/models/labels_jenis.txt
+    - assets/models/labels_apel_kematangan.txt
+    - assets/models/labels_jeruk_kematangan.txt
+    - assets/models/labels_nanas_kematangan.txt
+    - assets/models/labels_strowbery_kematangan.txt
